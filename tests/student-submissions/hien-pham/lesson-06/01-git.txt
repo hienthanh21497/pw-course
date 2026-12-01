@@ -1,0 +1,15 @@
+Giải thích các câu lệnh:
+a. git clone <url>
+- Lấy code từ 1 repo có sẵn về repo cá nhân
+
+b. git branch <branch_name>
+- Tạo branch mới
+
+c. git checkout <branch_name>
+- Chuyển sang nhánh branch_name
+
+d. git checkout -b <branch_name>
+- Tạo và chuyển sang nhánh mới
+
+e. git pull origin master
+- Pull code về repo cá nhân
