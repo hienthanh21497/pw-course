@@ -11,9 +11,10 @@ test('Todo Page', async ({ page }) => {
             await page.locator('//input[@id="new-task"]').fill(`Todo ${i}`);
             await page.locator('//button[@id="add-task"]').click();
         }
-        
-        page.on('dialog', async dialog => dialog.accept());
+    })
 
+    await test.step('Add 100 todo', async () => {
+        page.on('dialog', async dialog => dialog.accept());
         for (let i = 1; i <= 100; i++) {
             if (i % 2 !== 0) {
                 await page.click(`//button[@id="todo-${i}-delete"]`);

@@ -14,7 +14,7 @@ test('Input', async ({page}) => {
         await page.locator('//select[@id="interests"]').selectOption("sports");
         await page.locator('//select[@id="country"]').selectOption("australia");
         await page.locator('//input[@id="dob"]').pressSequentially("21041997");
-        await page.locator('//input[@id="profile"]').setInputFiles("data-test/images.jpeg");
+        await page.locator('//input[@id="profile"]').setInputFiles("tests/lesson-05/data-test/images.jpeg");
         await page.locator('//textarea[@id="bio"]').fill("testing 12356 324234 sfnds");
     })
 
